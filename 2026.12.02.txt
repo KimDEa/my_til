@@ -1,0 +1,32 @@
+2026.12.02 JavaScript 기초
+
+## 변수
+- `const`: 재할당 불가(기본), `let`: 재할당 가능
+- const 배열/객체는 안쪽 수정은 가능, 통째 교체는 불가
+
+## 자료형
+- typeof: number, string, boolean, undefined, bigint, object
+- `typeof []`, `typeof null` -> object (배열 확인은 `Array.isArray()`)
+
+## 문자열
+- 템플릿 문자열: `${변수}`
+- `length`(속성), `toUpperCase()`, `toLowerCase()`, `includes()` (대소문자 구분)
+
+## 형 변환 / 연산자
+- `"5" + 3` -> "53" (+는 문자열 이어 붙이기)
+- `"5" * 3` -> 15 (*, -, /는 숫자로 변환)
+- `==` 값만 비교, `===` 타입까지 비교 (===사용)
+- `%` 나머지, `**` 거듭제곱
+- `a++` 사용 후 증가, `++a` 증가 후 사용
+- `&&` AND, `||` OR, `!` NOT
+
+## 조건문
+- if / else if / else
+- switch: break 없으면 아래로 계속 실행
+- 삼항: `조건 ? 참 : 거짓`
+
+## 반복문
+- for (초기값; 조건; 증감)
+- while (조건)
+- for...of: 배열 값 하나씩
+- continue: 이번 회차 건너뛰기, break: 반복 종료
